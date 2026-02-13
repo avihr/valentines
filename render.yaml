@@ -1,0 +1,6 @@
+services:
+    - type: web
+      name: valentines-app
+      env: static
+      staticPublishPath: dist
+      buildCommand: npm install && npm run build
